@@ -1,0 +1,18 @@
+{
+  "name": "twitter-signal-finder",
+  "description": "Turn an offer into predictive Twitter/X queries, ranked live tweets, and thread-specific reply angles.",
+  "version": "0.1.1",
+  "author": {
+    "name": "William Flanagan",
+    "email": "wflanagan@audienti.com"
+  },
+  "homepage": "https://github.com/audienti/twitter-signal-finder",
+  "repository": "https://github.com/audienti/twitter-signal-finder",
+  "keywords": [
+    "twitter",
+    "x",
+    "signal-discovery",
+    "prospecting",
+    "reply-drafting"
+  ]
+}

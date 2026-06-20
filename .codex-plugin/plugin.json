@@ -1,0 +1,37 @@
+{
+  "name": "twitter-signal-finder",
+  "version": "0.1.1",
+  "description": "Turn an offer into predictive Twitter/X queries, ranked live tweets, and thread-specific reply angles.",
+  "author": {
+    "name": "William Flanagan",
+    "email": "wflanagan@audienti.com"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://github.com/audienti/twitter-signal-finder",
+  "repository": "https://github.com/audienti/twitter-signal-finder",
+  "keywords": [
+    "twitter",
+    "x",
+    "signal-discovery",
+    "prospecting",
+    "reply-drafting"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Twitter Signal Finder",
+    "shortDescription": "Find real Twitter/X posts where buyers, influencers, or operators reveal commercial signal in the open.",
+    "longDescription": "Turns an offer URL or short offer summary into predictive Twitter/X search queries, runs bounded Apify-backed discovery, filters launch spam, self-promo, and AI slop, keeps only engage-now posts, and drafts thread-specific public reply angles when useful.",
+    "developerName": "William Flanagan",
+    "category": "Sales",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Find Twitter/X signal for this offer and show the best tweets.",
+      "Turn this offer into Twitter/X search queries, findings, and reply angles.",
+      "Find real Twitter/X conversations where this ICP is exposing the problem."
+    ],
+    "brandColor": "#0F1419"
+  }
+}
