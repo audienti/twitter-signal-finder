@@ -1,0 +1,17 @@
+{
+  "name": "twitter-signal-finder",
+  "version": "0.1.1",
+  "description": "Turn an offer into predictive Twitter/X queries, ranked live tweets, and thread-specific reply angles.",
+  "author": {
+    "name": "Audienti",
+    "url": "https://audienti.com"
+  },
+  "repository": "https://github.com/audienti/twitter-signal-finder",
+  "keywords": [
+    "audienti",
+    "twitter",
+    "x",
+    "signals",
+    "gtm"
+  ]
+}
